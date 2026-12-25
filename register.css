@@ -1,0 +1,418 @@
+/* =========================
+   REGISTER PAGE COMPLETE
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(rgba(255,240,246,.75),
+    rgba(255,240,246,.75)),
+    url("../images/register-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+
+header{
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: #ffffff;
+}
+
+.container{
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 50px;
+}
+
+.logo h2{
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #e91e63;
+    font-weight: normal;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color: #e91e63;
+}
+
+
+/* =================
+ REGISTER SECTION
+================= */
+
+
+.register-section{
+
+    min-height:calc(100vh - 120px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+}
+
+
+
+/* MAIN CARD */
+
+
+.register-wrapper{
+
+    width:780px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.18);
+
+}
+
+
+
+/* remove image */
+
+.register-image{
+
+    display:none;
+
+}
+
+
+.register-container{
+
+    width:600px;
+
+}
+
+
+
+/* Heading */
+
+
+.register-container h1{
+
+    text-align:center;
+
+    font-size:42px;
+
+    color:#111;
+
+    margin-bottom:10px;
+
+}
+
+
+.register-container p{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:35px;
+
+}
+
+
+
+/* =================
+ INPUT DESIGN
+================= */
+
+
+.input-box{
+
+    position:relative;
+
+    margin-bottom:20px;
+
+}
+.input-box i:not(.fa-eye):not(.fa-eye-slash){
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    height:55px;
+
+    width:65px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#ffe5f0;
+
+    color:#e91e63;
+
+    border-radius:12px 0 0 12px;
+
+}
+
+
+
+
+
+.input-box input,
+.input-box textarea{
+
+    width:100%;
+
+    height:55px;
+
+    padding-left:85px;
+
+    padding-right:50px;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    font-family:'Poppins';
+
+}
+
+
+.input-box textarea{
+
+    height:100px;
+
+    padding-top:20px;
+
+    resize:none;
+
+}
+
+
+
+/* Eye */
+
+
+/* Password Eye Icon Fix */
+
+.eye-icon{
+    position:absolute !important;
+
+    right:18px !important;
+    top:50% !important;
+
+    transform:translateY(-50%) !important;
+
+    width:auto !important;
+    height:auto !important;
+
+    background:transparent !important;
+
+    display:block !important;
+
+    color:#e91e63;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    z-index:5;
+}
+
+
+.eye-icon i{
+    position:static !important;
+
+    width:auto !important;
+    height:auto !important;
+
+    background:none !important;
+
+    display:block !important;
+
+    color:#e91e63;
+
+}
+
+
+
+/* =================
+ BUTTON
+================= */
+
+
+.btn{
+
+
+    width:100%;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ec1970;
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+
+.btn:hover{
+
+    background:#d41460;
+
+}
+
+
+
+/* LOGIN LINK */
+
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:25px;
+
+}
+
+
+.login-link a{
+
+    color:#e91e63;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+}
+
+
+
+/* =================
+ FOOTER
+================= */
+
+
+footer{
+
+    background:#ec1970;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+footer span{
+
+    font-weight:700;
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+
+.register-wrapper{
+
+    width:95%;
+
+}
+
+
+.register-container h1{
+
+    font-size:32px;
+
+}
+
+
+nav ul{
+
+    gap:15px;
+
+}
+
+
+}

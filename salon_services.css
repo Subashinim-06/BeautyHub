@@ -1,0 +1,230 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    background:#fff5f9;
+
+}
+
+
+/* Navbar */
+
+.navbar{
+
+    width:90%;
+    margin:auto;
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+}
+
+
+.logo img{
+
+    width:50px;
+    height:50px;
+    border-radius:50%;
+
+}
+
+
+.logo h2{
+
+    color:#ff2b83;
+    font-size:28px;
+
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-size:18px;
+    font-weight:700;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#e91e63;
+}
+
+nav ul li a.active{
+    color:#e91e63;
+}
+
+
+
+
+/* Service Page */
+
+
+.service-page{
+
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+
+}
+
+
+
+.service-page h1{
+
+    color:#ff2b83;
+    font-size:32px;
+    margin-bottom:10px;
+
+}
+
+
+
+.service-page h2{
+
+    color:#333;
+    margin-bottom:35px;
+
+}
+
+
+
+
+/* Cards */
+
+
+.service-container{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+
+}
+
+
+
+.service-card{
+
+    background:white;
+    padding:30px 20px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+
+}
+
+
+
+.service-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+.service-card h3{
+
+    color:#ff2b83;
+    font-size:22px;
+    margin-bottom:15px;
+
+}
+
+
+
+.service-card p{
+
+    color:#666;
+    line-height:1.5;
+    margin-bottom:20px;
+
+}
+
+
+
+
+.service-card a{
+
+    display:inline-block;
+    padding:12px 25px;
+    background:#ff2b83;
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+
+}
+
+
+
+.service-card a:hover{
+
+    background:#e91e63;
+
+}
+
+
+
+
+/* Mobile Responsive */
+
+
+@media(max-width:900px){
+
+.service-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:600px){
+
+.service-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.navbar{
+
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+
+}
+
+
+nav{
+
+    margin-top:15px;
+
+}
+
+}

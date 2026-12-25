@@ -1,0 +1,1000 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Poppins", sans-serif;
+
+    background: #fffafb;
+
+    color: #333;
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.main-header {
+    width: 100%;
+
+    height: 100px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #f4e0e8;
+
+    box-shadow:
+        0 3px 15px rgba(237, 23, 99, 0.06);
+
+    position: relative;
+
+    z-index: 1000;
+}
+
+
+.navbar {
+    max-width: 1240px;
+
+    height: 100px;
+
+    margin: auto;
+
+    padding: 0 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-decoration: none;
+}
+
+
+.logo img {
+    width: 58px;
+
+    height: 58px;
+
+    object-fit: contain;
+}
+
+
+.logo span {
+    font-family: "Great Vibes", cursive;
+
+    font-size: 44px;
+
+    color: #ed1763;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 38px;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+
+nav ul li a {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 38px 0 34px;
+
+    text-decoration: none;
+
+    color: #444;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+nav ul li a:hover {
+    color: #ed1763;
+}
+
+
+/* ACTIVE PROFILE */
+
+nav ul li a.active {
+    color: #ed1763;
+}
+
+
+nav ul li a.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 22px;
+
+    height: 3px;
+
+    background: #ed1763;
+
+    border-radius: 10px;
+}
+
+
+/* LOGOUT */
+
+nav ul li a.logout {
+    color: #ed1763;
+}
+
+
+/* =====================================================
+   PROFILE BANNER
+===================================================== */
+
+.profile-banner {
+
+    width: 100%;
+
+    height: 180px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fff0f6,
+            #fff9fc,
+            #fff0f6
+        );
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-bottom: 1px solid #f5dce6;
+}
+
+
+/* SOFT DECORATION */
+
+.profile-banner::before {
+
+    content: "✿";
+
+    position: absolute;
+
+    left: 80px;
+
+    top: 20px;
+
+    font-size: 110px;
+
+    color: #f6c4d7;
+
+    opacity: 0.35;
+
+    transform: rotate(-15deg);
+}
+
+
+.profile-banner::after {
+
+    content: "❀";
+
+    position: absolute;
+
+    right: 80px;
+
+    top: 20px;
+
+    font-size: 100px;
+
+    color: #f6c4d7;
+
+    opacity: 0.35;
+
+    transform: rotate(15deg);
+}
+
+
+.banner-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+}
+
+
+.banner-content h1 {
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 48px;
+
+    font-weight: 500;
+
+    color: #ed1763;
+
+    margin-bottom: 8px;
+}
+
+
+.banner-content h1 span {
+
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+
+    margin: 0 12px;
+}
+
+
+.banner-content p {
+
+    font-size: 16px;
+
+    color: #666;
+}
+
+
+/* =====================================================
+   MAIN PROFILE CONTAINER
+===================================================== */
+
+.profile-container {
+
+    max-width: 1150px;
+
+    margin: 35px auto 45px;
+
+    padding: 0 20px;
+
+    display: grid;
+
+    grid-template-columns: 300px 1fr;
+
+    gap: 20px;
+
+    align-items: stretch;
+}
+
+
+/* =====================================================
+   LEFT PROFILE CARD
+===================================================== */
+
+.profile-sidebar {
+
+    background: #ffffff;
+
+    border: 1px solid #f0e3e8;
+
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   AVATAR SECTION
+===================================================== */
+
+.avatar-section {
+
+    height: 155px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff1f6,
+            #fff8fb
+        );
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-bottom: 1px solid #f1e2e8;
+}
+
+
+.avatar-circle {
+    width: 130px;
+    height: 130px;
+    margin: 25px auto 15px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #ffeaf2;
+    border: 5px solid #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.avatar-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =====================================================
+   USER NAME
+===================================================== */
+
+.profile-name {
+
+    text-align: center;
+
+    padding: 20px 15px 15px;
+}
+
+
+.profile-name h2 {
+
+    font-size: 21px;
+
+    color: #222;
+
+    margin-bottom: 4px;
+}
+
+
+.profile-name p {
+
+    font-size: 13px;
+
+    color: #ed1763;
+
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   PROFILE MENU
+===================================================== */
+
+.profile-menu {
+
+    padding: 18px 20px 25px;
+}
+
+
+.profile-menu-item {
+
+    width: 100%;
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 0 15px;
+
+    margin-bottom: 10px;
+
+    border: 1px solid #e8e8e8;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    text-decoration: none;
+
+    color: #333;
+
+    font-size: 13px;
+
+    transition: 0.25s ease;
+}
+
+
+.profile-menu-item > i:first-child {
+
+    width: 20px;
+
+    color: #555;
+
+    text-align: center;
+}
+
+
+.profile-menu-item span {
+
+    flex: 1;
+
+    font-weight: 500;
+}
+
+
+.profile-menu-item .arrow {
+
+    color: #777;
+
+    font-size: 12px;
+}
+
+
+/* ACTIVE */
+
+.profile-menu-item.active {
+
+    background: #fff0f6;
+
+    border-color: #f5bfd3;
+
+    color: #ed1763;
+}
+
+
+.profile-menu-item.active > i:first-child,
+
+.profile-menu-item.active .arrow {
+
+    color: #ed1763;
+}
+
+
+/* HOVER */
+
+.profile-menu-item:hover {
+
+    background: #fff0f6;
+
+    border-color: #f5bfd3;
+
+    color: #ed1763;
+}
+
+
+.profile-menu-item:hover > i:first-child,
+
+.profile-menu-item:hover .arrow {
+
+    color: #ed1763;
+}
+
+
+/* LOGOUT MENU */
+
+.profile-menu-item.logout-item:hover {
+
+    background: #fff1f1;
+
+    border-color: #f3caca;
+
+    color: #dc3545;
+}
+
+
+.profile-menu-item.logout-item:hover > i:first-child,
+
+.profile-menu-item.logout-item:hover .arrow {
+
+    color: #dc3545;
+}
+
+
+/* =====================================================
+   RIGHT INFORMATION CARD
+===================================================== */
+
+.profile-information {
+
+    background: #ffffff;
+
+    border: 1px solid #f0e3e8;
+
+    border-radius: 13px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.05);
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   INFORMATION HEADER
+===================================================== */
+
+.information-header {
+
+    height: 62px;
+
+    padding: 0 28px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.header-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.header-title i {
+
+    color: #ed1763;
+
+    font-size: 19px;
+}
+
+
+.header-title h2 {
+
+    color: #ed1763;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   INFORMATION BODY
+===================================================== */
+
+.information-body {
+
+    padding: 0 20px;
+}
+
+
+.information-row {
+
+    min-height: 60px;
+
+    display: grid;
+
+    grid-template-columns: 45px 280px 1fr;
+
+    align-items: center;
+
+    border-bottom: 1px solid #eeeeee;
+
+    padding: 0 10px;
+}
+
+
+.information-icon {
+
+    color: #ed1763;
+
+    font-size: 17px;
+
+    text-align: left;
+}
+
+
+.information-label {
+
+    color: #555;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+
+.information-value {
+
+    color: #222;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    word-break: break-word;
+}
+
+
+.address-row {
+
+    min-height: 75px;
+}
+
+
+.address-row .information-value {
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   EDIT SECTION
+===================================================== */
+
+.edit-section {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    padding: 15px 20px 18px;
+}
+
+
+.edit-profile-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 11px 18px;
+
+    background: #ed1763;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.edit-profile-btn:hover {
+
+    background: #d91459;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   SIMPLE FOOTER
+===================================================== */
+
+.simple-footer {
+
+    width: 100%;
+
+    background: #fff0f6;
+
+    border-top: 1px solid #f5d4e1;
+
+    margin-top: 20px;
+}
+
+
+.footer-content {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    min-height: 70px;
+
+    padding: 15px 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.footer-content p {
+
+    color: #777;
+
+    font-size: 12px;
+}
+
+
+.footer-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 12px;
+}
+
+
+.footer-links a {
+
+    color: #777;
+
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+
+.footer-links a:hover {
+
+    color: #ed1763;
+}
+
+
+.footer-links span {
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+
+        padding: 0 20px;
+    }
+
+
+    nav ul {
+
+        gap: 20px;
+    }
+
+
+    .logo span {
+
+        font-size: 37px;
+    }
+
+
+    .profile-container {
+
+        grid-template-columns: 250px 1fr;
+    }
+
+
+    .information-row {
+
+        grid-template-columns:
+            40px
+            180px
+            1fr;
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .main-header {
+
+        height: auto;
+    }
+
+
+    .navbar {
+
+        height: auto;
+
+        padding: 18px 15px;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    nav ul {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+
+    nav ul li a {
+
+        padding: 7px 0;
+    }
+
+
+    nav ul li a.active::after {
+
+        bottom: -3px;
+    }
+
+
+    .profile-banner {
+
+        height: 150px;
+    }
+
+
+    .banner-content h1 {
+
+        font-size: 38px;
+    }
+
+
+    .banner-content p {
+
+        font-size: 13px;
+
+        padding: 0 20px;
+    }
+
+
+    .profile-container {
+
+        grid-template-columns: 1fr;
+
+        padding: 0 12px;
+
+        margin-top: 25px;
+    }
+
+
+    .profile-sidebar {
+
+        width: 100%;
+    }
+
+
+    .information-row {
+
+        grid-template-columns:
+            35px
+            130px
+            1fr;
+
+        padding: 0 5px;
+    }
+
+
+    .information-label {
+
+        font-size: 12px;
+    }
+
+
+    .information-value {
+
+        font-size: 13px;
+    }
+
+
+    .footer-content {
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        text-align: center;
+
+        gap: 8px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .logo span {
+
+        font-size: 34px;
+    }
+
+
+    .avatar-section {
+
+        height: 140px;
+    }
+
+
+    .avatar-circle {
+
+        width: 105px;
+
+        height: 105px;
+
+        font-size: 44px;
+    }
+
+
+    .information-header {
+
+        padding: 0 18px;
+    }
+
+
+    .information-body {
+
+        padding: 0 10px;
+    }
+
+
+    .information-row {
+
+        grid-template-columns: 30px 105px 1fr;
+
+        min-height: 65px;
+    }
+
+
+    .information-value {
+
+        font-size: 12px;
+    }
+
+}

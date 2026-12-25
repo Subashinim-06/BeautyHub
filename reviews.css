@@ -1,0 +1,503 @@
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff7fa;
+    color: #333;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.review-page {
+    min-height: 100vh;
+    padding: 35px 20px 45px;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.review-header {
+    max-width: 850px;
+    margin: 0 auto 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.back-btn {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    color: #ed1763;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #ed1763;
+    color: #ffffff;
+}
+
+.review-header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #222;
+}
+
+.review-header p {
+    margin-top: 3px;
+    font-size: 13px;
+    color: #888;
+}
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.review-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   REVIEW CARD
+===================================================== */
+
+.review-card {
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    padding: 35px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+
+    border: 1px solid #f6e5ec;
+}
+
+
+/* =====================================================
+   BEAUTICIAN INFO
+===================================================== */
+
+.beautician-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffe4ee;
+    color: #ed1763;
+
+    border-radius: 50%;
+
+    font-size: 28px;
+}
+
+.beautician-info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 1.2px;
+
+    color: #aaa;
+}
+
+.beautician-info h2 {
+    margin-top: 5px;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    color: #222;
+}
+
+.beautician-info p {
+    margin-top: 7px;
+
+    font-size: 12px;
+
+    color: #54a66a;
+}
+
+.beautician-info p i {
+    margin-right: 4px;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.review-form {
+    width: 100%;
+}
+
+.form-section {
+    margin-bottom: 25px;
+}
+
+.form-section > label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #333;
+}
+
+.rating-help {
+    font-size: 11px;
+    color: #999;
+}
+
+
+/* =====================================================
+   STAR RATING
+===================================================== */
+
+.star-rating {
+    margin-top: 15px;
+
+    display: flex;
+    justify-content: center;
+
+    flex-direction: row-reverse;
+
+    gap: 8px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    font-size: 34px;
+
+    color: #ddd;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+/* Hover */
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #f5b400;
+}
+
+
+/* Selected */
+.star-rating input:checked ~ label {
+    color: #f5b400;
+}
+
+
+/* =====================================================
+   TEXTAREA
+===================================================== */
+
+textarea {
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 14px 15px;
+
+    border: 1px solid #eadde3;
+
+    border-radius: 10px;
+
+    resize: vertical;
+
+    min-height: 125px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 12px;
+
+    color: #333;
+
+    outline: none;
+
+    background: #fff;
+}
+
+textarea::placeholder {
+    color: #b6b6b6;
+}
+
+textarea:focus {
+    border-color: #ed1763;
+
+    box-shadow: 0 0 0 3px rgba(237, 23, 99, 0.08);
+}
+
+
+/* =====================================================
+   CHARACTER COUNT
+===================================================== */
+
+.character-count {
+    margin-top: 6px;
+
+    text-align: right;
+
+    font-size: 10px;
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   SUBMIT BUTTON
+===================================================== */
+
+.submit-review-btn {
+    width: 100%;
+
+    border: none;
+
+    padding: 13px 20px;
+
+    background: #ed1763;
+
+    color: #ffffff;
+
+    border-radius: 9px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.submit-review-btn i {
+    margin-right: 7px;
+}
+
+.submit-review-btn:hover {
+    background: #d91459;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 5px 15px rgba(237, 23, 99, 0.20);
+}
+
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.success-message {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    background: #effaf2;
+
+    border: 1px solid #d6f0dc;
+
+    border-radius: 10px;
+
+    color: #3c8d51;
+}
+
+.success-message > i {
+    font-size: 20px;
+}
+
+.success-message strong {
+    font-size: 13px;
+}
+
+.success-message p {
+    margin-top: 3px;
+
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   ERROR MESSAGE
+===================================================== */
+
+.error-message {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px 14px;
+
+    margin-bottom: 20px;
+
+    background: #fff1f1;
+
+    border: 1px solid #ffd8d8;
+
+    border-radius: 9px;
+
+    color: #d95353;
+
+    font-size: 11px;
+}
+
+.error-message i {
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   DONE BUTTON
+===================================================== */
+
+.done-btn {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 12px;
+
+    background: #ed1763;
+
+    color: #ffffff;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.done-btn:hover {
+    background: #d91459;
+}
+
+
+/* =====================================================
+   FOOTER NOTE
+===================================================== */
+
+.review-note {
+    max-width: 650px;
+
+    margin: 20px auto 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 7px;
+
+    font-size: 10px;
+
+    color: #aaa;
+}
+
+.review-note i {
+    color: #ed1763;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .review-page {
+        padding: 25px 15px 35px;
+    }
+
+    .review-header {
+        margin-bottom: 22px;
+    }
+
+    .review-header h1 {
+        font-size: 20px;
+    }
+
+    .review-header p {
+        font-size: 11px;
+    }
+
+    .review-card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .beautician-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 23px;
+    }
+
+    .beautician-info h2 {
+        font-size: 18px;
+    }
+
+    .star-rating label {
+        font-size: 29px;
+    }
+}

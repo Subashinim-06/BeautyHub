@@ -1,0 +1,744 @@
+/* ==========================
+        RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    background:#fff7fb;
+
+    color:#333;
+
+}
+
+
+header{
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: #ffffff;
+}
+
+.container{
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 50px;
+}
+
+.logo h2{
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #e91e63;
+    font-weight: normal;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color: #e91e63;
+}
+
+
+/* ==========================
+       BOOKING PAGE
+========================== */
+
+.booking-page{
+
+    width:92%;
+
+    max-width:1200px;
+
+    margin:35px auto 70px;
+
+}
+
+
+.back-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    color:#555;
+
+    font-size:14px;
+
+    margin-bottom:25px;
+
+}
+
+
+.back-link:hover{
+
+    color:#e91e63;
+
+}
+
+
+
+/* ==========================
+       TITLE
+========================== */
+
+.page-title{
+
+    text-align:center;
+
+    color:#222;
+
+    font-size:30px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* ==========================
+       PROGRESS
+========================== */
+
+.progress-container{
+
+    width:70%;
+
+    margin:0 auto 40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+.progress-step{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:8px;
+
+    min-width:100px;
+
+}
+
+
+.step-number{
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:50%;
+
+    background:#eee;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:600;
+
+    color:#555;
+
+}
+
+
+.progress-step span{
+
+    font-size:12px;
+
+    color:#666;
+
+}
+
+
+.progress-step.active .step-number{
+
+    background:#e91e63;
+
+    color:#fff;
+
+}
+
+
+.progress-step.active span{
+
+    color:#e91e63;
+
+    font-weight:600;
+
+}
+
+
+.progress-line{
+
+    width:120px;
+
+    height:2px;
+
+    background:#ddd;
+
+}
+
+
+
+/* ==========================
+       MAIN GRID
+========================== */
+
+.booking-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+}
+
+
+
+/* ==========================
+       CARDS
+========================== */
+
+.date-card,
+.time-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 7px 25px rgba(0,0,0,.08);
+
+    border:1px solid #f8dce8;
+
+}
+
+
+.date-card h3,
+.time-card h3{
+
+    font-size:18px;
+
+    margin-bottom:22px;
+
+    color:#222;
+
+}
+
+
+
+/* ==========================
+       CALENDAR
+========================== */
+
+.calendar-box{
+
+    border:1px solid #eee;
+
+    border-radius:15px;
+
+    padding:20px;
+
+}
+
+
+.calendar-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+
+.calendar-header strong{
+
+    font-size:16px;
+
+}
+
+
+.calendar-header button{
+
+    width:32px;
+
+    height:32px;
+
+    border:none;
+
+    background:#fff5f9;
+
+    color:#e91e63;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+}
+
+
+#appointment_date{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #f1c5d7;
+
+    border-radius:12px;
+
+    outline:none;
+
+    color:#444;
+
+    font-size:15px;
+
+    background:#fff;
+
+    cursor:pointer;
+
+}
+
+
+#appointment_date:focus{
+
+    border-color:#e91e63;
+
+    box-shadow:0 0 0 3px rgba(233,30,99,.1);
+
+}
+
+
+.date-note{
+
+    margin-top:15px;
+
+    font-size:12px;
+
+    color:#777;
+
+}
+
+
+.date-note i{
+
+    color:#e91e63;
+
+    margin-right:5px;
+
+}
+
+
+
+/* ==========================
+       TIME SLOTS
+========================== */
+
+.time-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:12px;
+
+}
+
+
+.time-option{
+
+    cursor:pointer;
+
+}
+
+
+.time-option input{
+
+    display:none;
+
+}
+
+
+.time-option span{
+
+    display:block;
+
+    text-align:center;
+
+    padding:13px 8px;
+
+    border:1px solid #eee;
+
+    border-radius:10px;
+
+    background:#fff;
+
+    color:#444;
+
+    font-size:13px;
+
+    transition:.3s;
+
+}
+
+
+.time-option span:hover{
+
+    border-color:#e91e63;
+
+    color:#e91e63;
+
+}
+
+
+.time-option input:checked + span{
+
+    background:#e91e63;
+
+    border-color:#e91e63;
+
+    color:#fff;
+
+    box-shadow:0 5px 12px rgba(233,30,99,.2);
+
+}
+
+
+.selected-time{
+
+    margin-top:20px;
+
+    color:#e91e63;
+
+    font-size:13px;
+
+}
+
+
+
+/* ==========================
+       SUMMARY
+========================== */
+
+.booking-summary{
+
+    margin-top:30px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:25px 30px;
+
+    box-shadow:0 7px 25px rgba(0,0,0,.08);
+
+    border:1px solid #f8dce8;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:30px;
+
+}
+
+
+.summary-info{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px 35px;
+
+    flex:1;
+
+}
+
+
+.summary-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+
+.summary-item span{
+
+    font-size:11px;
+
+    color:#888;
+
+}
+
+
+.summary-item strong{
+
+    font-size:13px;
+
+    color:#333;
+
+}
+
+
+.summary-item.price strong{
+
+    color:#e91e63;
+
+    font-size:18px;
+
+}
+
+
+
+/* ==========================
+       NEXT BUTTON
+========================== */
+
+.next-btn{
+
+    min-width:145px;
+
+    padding:14px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#e91e63;
+
+    color:#fff;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.next-btn:hover{
+
+    background:#c2185b;
+
+    transform:translateY(-2px);
+
+}
+
+
+.next-btn i{
+
+    margin-left:8px;
+
+}
+
+
+
+footer{
+    background:#ffffff;
+    color:#333;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+footer span{
+    color:#e91e63;
+    font-weight:600;
+}
+
+
+/* ==========================
+        RESPONSIVE
+========================== */
+
+@media(max-width:1000px){
+
+    nav ul{
+
+        gap:15px;
+
+    }
+
+    nav ul li a{
+
+        font-size:12px;
+
+    }
+
+    .progress-container{
+
+        width:90%;
+
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+
+    .booking-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .summary-info{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+
+    .booking-summary{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+
+    .next-btn{
+
+        width:100%;
+
+    }
+
+
+    .progress-container{
+
+        width:100%;
+
+    }
+
+
+    .progress-line{
+
+        width:50px;
+
+    }
+
+}
+
+
+@media(max-width:500px){
+
+    .booking-page{
+
+        width:94%;
+
+    }
+
+
+    .time-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
+    .summary-info{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .logo h2{
+
+        font-size:30px;
+
+    }
+
+}

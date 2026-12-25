@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff9fb;
+    color: #333;
+    min-height: 100vh;
+}
+
+
+/* HEADER */
+
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #f3dce5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: 500;
+    color: #d65a86;
+}
+
+
+/* ADMIN LABEL */
+
+.admin-label {
+    color: #777;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.admin-label i {
+    color: #d65a86;
+    margin-right: 6px;
+}
+
+
+/* LOGIN SECTION */
+
+.admin-login-section {
+    min-height: calc(100vh - 142px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 50px 20px;
+}
+
+
+/* LOGIN CARD */
+
+.admin-login-card {
+    width: 100%;
+    max-width: 440px;
+
+    background: #ffffff;
+
+    padding: 40px 42px;
+
+    border-radius: 18px;
+
+    border: 1px solid #f1d9e2;
+
+    box-shadow: 0 12px 35px rgba(190, 100, 135, 0.10);
+
+    text-align: center;
+}
+
+
+/* ADMIN ICON */
+
+.admin-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fdebf2;
+
+    color: #d65a86;
+
+    font-size: 28px;
+}
+
+
+/* HEADING */
+
+.admin-login-card h1 {
+    font-size: 27px;
+    font-weight: 600;
+
+    color: #333;
+
+    margin-bottom: 7px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #777;
+
+    margin-bottom: 5px;
+}
+
+.access-text {
+    font-size: 12px;
+    color: #b06a85;
+
+    margin-bottom: 25px;
+}
+
+
+/* ERROR */
+
+.error-message {
+    background: #fff1f3;
+    color: #c04d68;
+
+    border: 1px solid #f3cbd5;
+
+    padding: 11px 12px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    margin-bottom: 18px;
+
+    text-align: left;
+}
+
+.error-message i {
+    margin-right: 6px;
+}
+
+
+/* INPUT */
+
+.input-box {
+    position: relative;
+
+    width: 100%;
+
+    margin-bottom: 17px;
+}
+
+.input-box > i {
+    position: absolute;
+
+    left: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #c66b8b;
+
+    font-size: 15px;
+}
+
+.input-box input {
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 45px;
+
+    border: 1px solid #e8d5dc;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    color: #333;
+
+    background: #fff;
+}
+
+.input-box input:focus {
+    border-color: #d87598;
+
+    box-shadow: 0 0 0 3px rgba(216, 117, 152, 0.10);
+}
+
+.input-box input::placeholder {
+    color: #aaa;
+}
+
+
+/* EYE ICON */
+
+.eye-icon {
+    position: absolute;
+
+    right: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #999;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+/* BUTTON */
+
+.admin-btn {
+    width: 100%;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #d65a86;
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.admin-btn:hover {
+    background: #c64e79;
+
+    transform: translateY(-1px);
+}
+
+.admin-btn i {
+    margin-right: 7px;
+}
+
+
+/* FOOTER */
+
+footer {
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border-top: 1px solid #f3dce5;
+}
+
+footer p {
+    font-size: 12px;
+
+    color: #999;
+
+    text-align: center;
+}
+
+footer span {
+    color: #d65a86;
+
+    font-weight: 500;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 72px;
+    }
+
+    .logo h2 {
+        font-size: 29px;
+    }
+
+    .admin-label {
+        font-size: 12px;
+    }
+
+    .admin-login-card {
+        padding: 32px 25px;
+    }
+
+}
